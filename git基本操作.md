@@ -128,9 +128,9 @@ code reviewer们经过讨论，如果觉得可以，就由管理员merge上去
 ```
 git checkout branch-name
 ```
-第二步：git reflog查出要回退到merge前的版本号
+第二步：git log查出要回退到merge前的版本号
 ```
-git reflog
+git log
 ```
 第三步：git reset --hard [版本号]
 ```
