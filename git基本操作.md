@@ -112,11 +112,29 @@ $ git push origin Ducky
 注意一定要选择至少一名reviewer，否则pr提交是错误的
 code reviewer们经过讨论，如果觉得可以，就由管理员merge上去
 
-#### 5.5 其他操作
+### 5.5 修改git commit信息（windows系统）
+- 1.使用 git commit --amend 命令（修改最近一次提交的注释信息），会进入到vim 编辑器    
+- 2.按下字母键 c（此时进入编辑状态），可以开始修改注释信息    
+- 3.按下Esc (退出编辑状态)； 接着连按两次大写字母Z，你会惊喜的发现，终于保存好退出来了！    
+ 
+### 5.6 切换分支及合并分支
 
 ```bash
 切换分支：git checkout [branch-name]
 合并指定分支到当前分支：git merge [branch-name]
+```
+### 5.7 git merge后悔了怎么办？
+第一步：git checkout到你要恢复的那个分支上
+```
+git checkout branch-name
+```
+第二步：git reflog查出要回退到merge前的版本号
+```
+git reflog
+```
+第三步：git reset --hard [版本号]
+```
+git reset --hard f82cfd2
 ```
 
 以上，就是git的操作流程和常用命令，欢迎补充
